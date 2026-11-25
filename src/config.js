@@ -18,6 +18,7 @@ export default {
     admins: [
       "820234173574938635", // rinderpest
       "1346147093584019467", // chiptumor
+      "477330630477348865", // tameable
     ],
   },
 };
