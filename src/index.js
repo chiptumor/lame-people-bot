@@ -90,7 +90,7 @@ async function start([channelId, config]) {
     print(`  ${msg.author} sent ${msg.content
       ? `"${msg.content}"`
       : "the one message"}`);
-    closeChannel();
+    closeChannel(true);
     const member = await guild.members.fetch(msg.author.id);
     try {
       await member.roles.add(config.role);
