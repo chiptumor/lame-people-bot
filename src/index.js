@@ -81,6 +81,8 @@ async function start([channelId, config]) {
       continue;
     }
     
+    if (!messages.size) continue;
+    
     finalFunction(messages.at(0));
   }
 
