@@ -75,9 +75,7 @@ async function start([channelId, config]) {
         errors: [ "time" ]
       });
     } catch (error) {
-      print(`caught awaitMessages error: [${
-        Discord.DiscordjsErrorCodes[error.code]
-      }] ${error.message}`);
+      print(`caught awaitMessages error: ${error}`);
       continue;
     }
     
